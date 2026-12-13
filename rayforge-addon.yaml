@@ -15,7 +15,7 @@ long_description: |
   **Tools - Detect Stock from Camera**.
 screenshots:
   - screenshots/screenshot.png
-url: "https://github.com/barebaric/rayforge-addon-smart-stock"
+url: "https://github.com/rayforge-org/rayforge-addon-smart-stock"
 api_version: 27
 author:
   name: "Samuel Abels"
